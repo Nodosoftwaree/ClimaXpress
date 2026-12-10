@@ -1,6 +1,9 @@
 export const siteConfig = {
   name: 'ClimaXpress',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://climaxpress.com',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://climaxpress.com.mx',
+  // Aviso de privacidad: vive en el sistema (app.climaxpress.com.mx), que es
+  // donde se tratan los datos de los clientes (WhatsApp, rentas, pagos).
+  privacyUrl: 'https://app.climaxpress.com.mx/privacidad',
   tagline: 'Climatización que te refresca, calor que te abraza',
   description:
     'Renta e instalación de aerocoolers y calentones de agua a gas en Hermosillo. Climatización eficiente y agua caliente al instante con entrega, instalación profesional y garantía.',

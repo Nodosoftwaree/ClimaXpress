@@ -102,6 +102,10 @@ export function Footer() {
 
         <div className="mt-12 border-t border-white/10 pt-6 text-center text-xs text-white/35">
           © {year} ClimaXpress. Todos los derechos reservados.
+          <span aria-hidden="true"> · </span>
+          <a href={siteConfig.privacyUrl} className="hover:text-white/70 hover:underline">
+            Aviso de privacidad
+          </a>
         </div>
       </Container>
     </footer>
