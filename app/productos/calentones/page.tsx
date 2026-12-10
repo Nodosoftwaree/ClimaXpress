@@ -37,7 +37,7 @@ const calentonServiceSchema = serviceSchema({
     'Renta de calentones de paso a gas en Hermosillo y alrededores, con agua caliente al instante, entrega e instalación profesional incluida.',
   serviceType: 'Renta de calentadores de paso a gas',
   url: `${siteConfig.url}/productos/calentones`,
-  minPrice: 550,
+  minPrice: 600,
 });
 
 const features = [

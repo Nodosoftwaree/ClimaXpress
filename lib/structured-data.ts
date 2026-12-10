@@ -85,7 +85,7 @@ export function localBusinessSchema() {
           priceCurrency: 'MXN',
           priceSpecification: {
             '@type': 'PriceSpecification',
-            price: 550,
+            price: 600,
             priceCurrency: 'MXN',
             unitText: 'día',
           },

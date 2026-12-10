@@ -17,7 +17,7 @@ export const faqs: Faq[] = [
   {
     question: '¿Cuánto cuesta rentar un calentón?',
     answer:
-      'La renta de calentones (calentadores de paso a gas) es de $550 MXN por día, con instalación incluida. Solo se suma el costo de envío según tu distancia dentro de Hermosillo y alrededores.',
+      'La renta de calentones (calentadores de paso a gas) es de $600 MXN por día, con instalación incluida. Solo se suma el costo de envío según tu distancia dentro de Hermosillo y alrededores.',
   },
   {
     question: '¿Hacen entrega e instalación a domicilio?',

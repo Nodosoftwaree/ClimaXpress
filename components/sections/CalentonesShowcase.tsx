@@ -60,7 +60,7 @@ const models: Model[] = [
     name: 'Café Obscuro',
     tagline: 'Fire Sense en acero con acabado café oscuro.',
     startIndex: 0,
-    pricePerDay: 550,
+    pricePerDay: 600,
     priceIncludes: 'Gas incluido',
     specs: [
       ...sharedSpecs,
@@ -74,7 +74,7 @@ const models: Model[] = [
     name: 'Gris Claro',
     tagline: 'Fire Sense en acero con acabado gris claro.',
     startIndex: 1,
-    pricePerDay: 550,
+    pricePerDay: 600,
     priceIncludes: 'Gas incluido',
     specs: [
       ...sharedSpecs,
@@ -88,7 +88,7 @@ const models: Model[] = [
     name: 'Café Gratinado',
     tagline: 'Estufa en metal con acabado café gratinado.',
     startIndex: 2,
-    pricePerDay: 550,
+    pricePerDay: 600,
     priceIncludes: 'Gas incluido',
     specs: [
       ...sharedSpecs,
